@@ -6,6 +6,11 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- `agency-os lint --fix`: before linting, adds every note missing from its folder's MOC to that MOC, under one
+  marked heading. Running it twice adds nothing; notes are linked by path when their name is ambiguous.
+
 ### Changed
 
 - Every repository URL, badge, install command and citation now points at `growthofinfluence/agency-os`.
