@@ -5,4 +5,4 @@ works, plus the tooling that keeps it honest: lint, index, session logs, client
 spinouts and stats. Standard library only.
 """
 
-__version__ = "0.1.0"
+__version__ = "0.2.0"
