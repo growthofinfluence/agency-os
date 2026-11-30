@@ -283,7 +283,7 @@ Every note has `tags`, `type`, `status` and `date` frontmatter , an arrow to exa
 | Command | What it does |
 |---|---|
 | `agency-os init DIR [--name N] [--no-examples] [--hooks]` | Scaffold a vault, `CLAUDE.md` and `vault-autopilot.md` |
-| `agency-os lint [VAULT] [--format json\|github] [--strict]` | Integrity checks; exit 1 on errors |
+| `agency-os lint [VAULT] [--format json\|github] [--strict] [--fix]` | Integrity checks; exit 1 on errors. `--fix` first adds notes missing from their MOC |
 | `agency-os index [VAULT] [--check]` | Regenerate the All Notes Index, or check it is current |
 | `agency-os stats [VAULT] [--format json]` | Size, link density, orphan rate, hub coverage, activity |
 | `agency-os loops [VAULT] [--overdue] [--owner NAME]` | Open loops from the register |
@@ -356,8 +356,8 @@ The full write-up, with the limits, is in [docs/methodology.md](docs/methodology
 
 ## Roadmap
 
-- `agency-os lint --fix` for the mechanical findings : MOC membership, missing hub arrows on notes
-  with an obvious parent , frontmatter defaults.
+- More `agency-os lint --fix` fixes (MOC membership is done): missing hub arrows on notes with an obvious
+  parent , frontmatter defaults.
 - A "since your last session" digest per person , built from the session logs.
 - A PyPI release, so `pipx install agency-os` replaces the git URL.
 - Hook commands that pick `python3`, `python` or `py` automatically, for Windows without edits.

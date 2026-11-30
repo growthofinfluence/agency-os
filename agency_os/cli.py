@@ -76,6 +76,13 @@ def cmd_lint(args):
     unknown = ignore - set(CHECKS)
     if unknown:
         raise UsageError("unknown check(s) for --ignore: {}".format(", ".join(sorted(unknown))))
+    if args.fix:
+        from .fix import fix_mocs
+        added = fix_mocs(vault)
+        for moc_rel, rel in added:
+            print("fixed  {}: listed in {}".format(rel, moc_rel), file=sys.stderr)
+        if added:
+            vault = open_vault(args.vault)
     result = lint(vault, ignore=ignore)
     if args.format == "json":
         print(json.dumps(result.as_dict(), indent=2, ensure_ascii=False))
@@ -275,6 +282,8 @@ def build_parser():
     p.add_argument("--quiet", "-q", action="store_true", help="print the summary line only")
     p.add_argument("--ignore", action="append", metavar="CHECK[,CHECK]",
                    help="skip checks: " + ", ".join(CHECKS))
+    p.add_argument("--fix", action="store_true",
+                   help="apply mechanical fixes first (today: add missing notes to their MOC), then lint")
     p.set_defaults(func=cmd_lint)
 
     p = sub.add_parser("index", help="regenerate the All Notes Index note")
