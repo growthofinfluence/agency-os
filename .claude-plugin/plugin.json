@@ -1,7 +1,7 @@
 {
   "name": "agency-os",
   "displayName": "Agency OS",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Run your agency on Claude Code and Obsidian: every session starts knowing the company vault, captures what it learns, and logs itself.",
   "author": {
     "name": "Chris Fountoulis",

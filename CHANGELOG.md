@@ -6,6 +6,8 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+## [0.2.0] - 2026-11-30
+
 ### Added
 
 - `agency-os lint --fix`: before linting, adds every note missing from its folder's MOC to that MOC, under one
@@ -48,4 +50,5 @@ First public release.
 - Documentation: architecture, team setup, client vaults, FAQ.
 
 [0.1.0]: https://github.com/growthofinfluence/agency-os/releases/tag/v0.1.0
-[Unreleased]: https://github.com/growthofinfluence/agency-os/compare/v0.1.0...HEAD
+[Unreleased]: https://github.com/growthofinfluence/agency-os/compare/v0.2.0...HEAD
+[0.2.0]: https://github.com/growthofinfluence/agency-os/compare/v0.1.0...v0.2.0
