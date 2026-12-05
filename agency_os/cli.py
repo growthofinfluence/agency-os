@@ -297,7 +297,7 @@ def build_parser():
     p.add_argument("--format", choices=("text", "json"), default="text")
     p.set_defaults(func=cmd_stats)
 
-    p = sub.add_parser("spinout", help="copy one client's notes and linked knowledge into a sanitised vault")
+    p = sub.add_parser("spinout", help="copy one client's notes and linked knowledge into a sanitized vault")
     p.add_argument("vault", help="source vault")
     p.add_argument("--client", required=True, help="client note name, e.g. \"Acme Bakery\"")
     p.add_argument("--out", required=True, help="folder for the new vault (must be outside the source)")
@@ -308,7 +308,7 @@ def build_parser():
     p.add_argument("--force", action="store_true", help="replace a non-empty output folder")
     p.set_defaults(func=cmd_spinout)
 
-    hook_help = "reads the Claude Code hook JSON on stdin; always exits 0"
+    hook_help = "Reads the Claude Code hook JSON on stdin; always exits 0"
     p = sub.add_parser("session-log", help="append a session log entry from a Stop hook payload on stdin",
                        description="Append a structured session log entry. " + hook_help)
     p.add_argument("--vault", help="vault folder (default: found from the payload cwd)")
