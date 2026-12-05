@@ -5,6 +5,7 @@
 ## How it was tested
 
 - [ ] `python -m unittest discover -s tests` passes
+- [ ] `ruff check .` is clean
 - [ ] `agency-os lint template-vault --strict` is clean
 - [ ] `agency-os index template-vault --check` passes (run `agency-os index template-vault` if you touched notes)
 - [ ] New template vault files are listed in `[tool.setuptools.data-files]` in `pyproject.toml`
