@@ -194,9 +194,9 @@ Start Claude Code in `my-agency/` and the first thing the session sees is the co
 ## Why this exists
 
 [Growth Of Influence](https://growthofinfluence.com) is a small digital marketing agency in
-Thessaloniki, Greece. Most of its work now runs through Claude Code : client deliverables,
+Thessaloniki, Greece. Most of its work now runs through Claude Code: client deliverables,
 websites, reporting and internal tools. The expensive part was never the model. It was context.
-Every new session started from zero and every teammate held a diffrent slice of what the
+Every new session started from zero and every teammate held a different slice of what the
 company knew.
 
 So the company memory moved into one Obsidian vault that every session reads at start and
@@ -208,14 +208,14 @@ what is overdue and why each decision was made before it is asked anything.
 
 Personal second-brain setups are everywhere. Company versions are rare: several people and
 many sessions sharing one memory, with rules about what goes where. agency-os is that system
-extracted and generalised. You get the vault structure, the protocol, the hooks and the tooling,
+extracted and generalized. You get the vault structure, the protocol, the hooks and the tooling,
 with a fictional agency (Northwind Studio) in place of the real one.
 
 ## Features
 
 | | |
 |---|---|
-| **A vault with a spine** | Numbered folders, a company node above four hubs (Management, Product, Sales, Marketing) with a tie-breaker order, a MOC per folder, an open loops register, decision records, seven templates, a Home dashboard and Obsidian settings (navy and gold CSS snippet, graph colour groups, bookmarks) that look right on first open |
+| **A vault with a spine** | Numbered folders, a company node above four hubs (Management, Product, Sales, Marketing) with a tie-breaker order, a MOC per folder, an open loops register, decision records, seven templates, a Home dashboard and Obsidian settings (navy and gold CSS snippet, graph color groups, bookmarks) that look right on first open |
 | **Instructions sessions follow** | A `CLAUDE.md` template (identity, hard rules, pointers, "update facts in place, never append") and `vault-autopilot.md`, the capture protocol: what to capture, where each kind goes, how to dedup, how to link |
 | **A briefing at every session start** | Where the vault is, what to read first, open and overdue loops, the latest session summaries and the lint state |
 | **Session logs that write themselves** | One structured entry per turn (prompt, files changed, summary) with credentials redacted, one file per person per day so teammates never conflict |
@@ -275,19 +275,19 @@ vault/
 └── agency-os.json        optional configuration
 ```
 
-Every note has `tags`, `type`, `status` and `date` frontmatter , an arrow to exactly one hub
+Every note has `tags`, `type`, `status` and `date` frontmatter, an arrow to exactly one hub
 (`→ [[Sales]]`) under its title, a one line summary and a `## Related` section last.
 
 ## Commands
 
 | Command | What it does |
 |---|---|
-| `agency-os init DIR [--name N] [--no-examples] [--hooks]` | Scaffold a vault, `CLAUDE.md` and `vault-autopilot.md` |
-| `agency-os lint [VAULT] [--format json\|github] [--strict] [--fix]` | Integrity checks; exit 1 on errors. `--fix` first adds notes missing from their MOC |
-| `agency-os index [VAULT] [--check]` | Regenerate the All Notes Index, or check it is current |
+| `agency-os init DIR [--name N] [--vault-dir D] [--no-examples] [--hooks] [--force]` | Scaffold a vault, `CLAUDE.md` and `vault-autopilot.md`. `--hooks` writes project hooks for use without the plugin; `--force` replaces existing files |
+| `agency-os lint [VAULT] [--format json\|github] [--strict] [--quiet] [--ignore CHECKS] [--fix]` | Integrity checks; exit 1 on errors (warnings too with `--strict`). `--ignore` skips named checks, `--fix` first adds notes missing from their MOC |
+| `agency-os index [VAULT] [--check] [--stdout]` | Regenerate the All Notes Index, or check it is current |
 | `agency-os stats [VAULT] [--format json]` | Size, link density, orphan rate, hub coverage, activity |
-| `agency-os loops [VAULT] [--overdue] [--owner NAME]` | Open loops from the register |
-| `agency-os spinout VAULT --client NAME --out DIR` | Standalone sanitised client vault, with a leak check |
+| `agency-os loops [VAULT] [--overdue] [--owner NAME] [--today DATE] [--format json]` | Open loops from the register |
+| `agency-os spinout VAULT --client NAME --out DIR [--deny TERM] [--denylist FILE] [--depth N] [--force]` | Standalone sanitized client vault, with a leak check |
 | `agency-os session-log` | Stop hook: append a session log entry from the payload on stdin |
 | `agency-os checkpoint` | PreCompact hook: save a checkpoint note |
 | `agency-os context [--hook]` | SessionStart hook: print the briefing |
@@ -325,13 +325,13 @@ switch a check off.
 ## Methodology
 
 agency-os was not designed on a whiteboard. It was extracted from a production agency vault of
-about 900 notes that a team uses every day through Claude Code, then generalised until no
+about 900 notes that a team uses every day through Claude Code, then generalized until no
 business content was left.
 
 | Question | Answer |
 |---|---|
 | Where the rules come from | Each lint check targets a failure mode seen in the production vault: orphans, broken links, generically named notes, empty notes, notes with no parent hub |
-| How it is tested | 90 unit tests over the template vault plus a fixture vault with planted errors, asserted to the exact count (11 errors, 5 warnings) |
+| How it is tested | 104 unit tests over the template vault plus a fixture vault with planted errors, asserted to the exact count (11 errors, 5 warnings) |
 | How the hooks are tested | With realistic Claude Code hook payloads and a JSONL transcript that includes tool results, subagent turns and a planted credential |
 | How sync is tested | Against a real bare git remote and two clones: rebase, index-only conflicts, real conflicts, held-back secrets |
 | Where CI runs | Python 3.9 and 3.12 on Ubuntu 24.04, Python 3.12 on macOS, plus a job that installs the package and lints the template vault, a fresh scaffold and a client spinout |
@@ -357,8 +357,8 @@ The full write-up, with the limits, is in [docs/methodology.md](docs/methodology
 ## Roadmap
 
 - More `agency-os lint --fix` fixes (MOC membership is done): missing hub arrows on notes with an obvious
-  parent , frontmatter defaults.
-- A "since your last session" digest per person , built from the session logs.
+  parent, frontmatter defaults.
+- A "since your last session" digest per person, built from the session logs.
 - A PyPI release, so `pipx install agency-os` replaces the git URL.
 - Hook commands that pick `python3`, `python` or `py` automatically, for Windows without edits.
 
