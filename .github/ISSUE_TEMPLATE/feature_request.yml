@@ -13,7 +13,7 @@ body:
     id: proposal
     attributes:
       label: What you would like
-      description: The behaviour or change you have in mind, and how you would use it.
+      description: The behavior or change you have in mind, and how you would use it.
     validations:
       required: true
   - type: textarea

@@ -7,7 +7,7 @@ was extracted from a vault a real team uses every day, every rule maps to a fail
 hitting, and every claim in the README is either tested or measured.
 
 - [Where it comes from](#where-it-comes-from)
-- [What was generalised and what was left out](#what-was-generalised-and-what-was-left-out)
+- [What was generalized and what was left out](#what-was-generalized-and-what-was-left-out)
 - [Where the lint rules come from](#where-the-lint-rules-come-from)
 - [How it is tested](#how-it-is-tested)
 - [Continuous integration](#continuous-integration)
@@ -17,28 +17,28 @@ hitting, and every claim in the README is either tested or measured.
 ## Where it comes from
 
 [Growth Of Influence](https://growthofinfluence.com) runs its company memory as one Obsidian
-vault of about 900 notes. Clients , projects, SOPs, decisions and meetings live there along with
+vault of about 900 notes. Clients, projects, SOPs, decisions and meetings live there along with
 an open loops register and per-person session logs. Several team members' vaults were merged
-into it. The team works in it daily through Claude Code : every session reads the vault before it
+into it. The team works in it daily through Claude Code: every session reads the vault before it
 starts and writes back what it learned.
 
 agency-os is the machinery of that vault taken out and made general. The folder spine, the four
 hubs, the capture protocol, the hooks, the linter, the index, the client spinout and the git sync
 all ran in production first.
 
-## What was generalised and what was left out
+## What was generalized and what was left out
 
 | Kept: the mechanism | Removed: the business |
 |---|---|
 | Numbered folder spine, four hubs, MOC per folder | Every real client, project and person |
 | `CLAUDE.md` structure and the "update facts in place" rule | The company's own rules, prices and decisions |
 | The capture protocol (`vault-autopilot.md`) | Anything that names a tool stack, server or account |
-| Hook behaviour: briefing, session log, checkpoint | Real transcripts and real session logs |
+| Hook behavior: briefing, session log, checkpoint | Real transcripts and real session logs |
 | Lint checks, index format, spinout scrub, sync safety rules | Hard-coded hub, folder and MOC names, now settings in `agency-os.json` |
 
-The template vault describes a fictional agency , Northwind Studio, with three clients and five
-people. It exercises every feature: open loops with one overdue, decision records , session logs,
-a client with a project and a meeting , an archived note.
+The template vault describes a fictional agency, Northwind Studio, with three clients and five
+people. It exercises every feature: open loops with one overdue, decision records, session logs,
+a client with a project and a meeting, an archived note.
 
 > [!NOTE]
 > The production vault itself is private. What is public is everyting needed to build your own.
@@ -64,7 +64,7 @@ The thresholds are deliberately strict: the template vault lints with zero findi
 
 ## How it is tested
 
-The suite is 90 tests on the standard library `unittest`, with nothing to install.
+The suite is 104 tests on the standard library `unittest`, with nothing to install.
 
 | Area | How |
 |---|---|
