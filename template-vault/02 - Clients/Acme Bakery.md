@@ -27,7 +27,7 @@ Neighbourhood bakery with two shops. Retainer since October 2026: website relaun
 ## Key facts
 
 - Prefers WhatsApp for quick questions, email for anything that needs a decision.
-- Brand colours are cream and dark brown; the logo file is the one from the 2026 rebrand only.
+- Brand colors are cream and dark brown; the logo file is the one from the 2026 rebrand only.
 - Approvals come from the owner; the shop manager can approve captions but not prices.
 
 ## History
