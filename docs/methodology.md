@@ -87,7 +87,7 @@ The suite is 104 tests on the standard library `unittest`, with nothing to insta
 
 | Job | Runs on | What it does |
 |---|---|---|
-| `test` | Python 3.9 and 3.12 on Ubuntu 24.04, Python 3.12 on macOS | The full unit test suite |
+| `test` | Python 3.9, 3.12 and 3.13 on Ubuntu 24.04, Python 3.12 on macOS | The full unit test suite |
 | `vault` | Python 3.12 on Ubuntu | Installs the package with pip, lints the template vault with `--strict --format github`, checks the index, prints stats, scaffolds two fresh vaults and lints them, spins out a client vault and lints that |
 
 The `vault` job tests the installed package, not the checkout. That is what catches a template

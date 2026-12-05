@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" role="img" aria-label="agency-os: run your agency on Claude Code and Obsidian">
+<title>agency-os: run your agency on Claude Code and Obsidian</title>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0D1B4B"/><stop offset="1" stop-color="#14286b"/></linearGradient>
+<radialGradient id="glow" cx="0.85" cy="0.1" r="0.7"><stop offset="0" stop-color="#F5A623" stop-opacity="0.14"/><stop offset="1" stop-color="#F5A623" stop-opacity="0"/></radialGradient>
+</defs>
+<style>text{font-family:Quicksand, 'Avenir Next', 'Segoe UI', system-ui, -apple-system, Helvetica, Arial, sans-serif}</style>
+<rect width="1280" height="640" fill="url(#bg)"/>
+<rect width="1280" height="640" fill="url(#glow)"/>
+<line x1="990.0" y1="330.0" x2="825.0" y2="240.0" stroke="#F5A623" stroke-opacity="0.55" stroke-width="2"/>
+<line x1="990.0" y1="330.0" x2="1132.5" y2="217.5" stroke="#F5A623" stroke-opacity="0.55" stroke-width="2"/>
+<line x1="990.0" y1="330.0" x2="795.0" y2="412.5" stroke="#F5A623" stroke-opacity="0.55" stroke-width="2"/>
+<line x1="990.0" y1="330.0" x2="1170.0" y2="420.0" stroke="#F5A623" stroke-opacity="0.55" stroke-width="2"/>
+<line x1="990.0" y1="330.0" x2="1005.0" y2="487.5" stroke="#F5A623" stroke-opacity="0.55" stroke-width="2"/>
+<line x1="825.0" y1="240.0" x2="930.0" y2="150.0" stroke="#F5A623" stroke-opacity="0.55" stroke-width="2"/>
+<line x1="1132.5" y1="217.5" x2="1230.0" y2="322.5" stroke="#F5A623" stroke-opacity="0.55" stroke-width="2"/>
+<line x1="1170.0" y1="420.0" x2="1230.0" y2="322.5" stroke="#F5A623" stroke-opacity="0.55" stroke-width="2"/>
+<line x1="795.0" y1="412.5" x2="1005.0" y2="487.5" stroke="#F5A623" stroke-opacity="0.55" stroke-width="2"/>
+<line x1="825.0" y1="240.0" x2="795.0" y2="412.5" stroke="#F5A623" stroke-opacity="0.55" stroke-width="2"/>
+<circle cx="990.0" cy="330.0" r="33.0" fill="#F5A623" stroke="#F5A623" stroke-width="3"/>
+<circle cx="825.0" cy="240.0" r="16.5" fill="#0D1B4B" stroke="#F5A623" stroke-width="3"/>
+<circle cx="1132.5" cy="217.5" r="16.5" fill="#0D1B4B" stroke="#F5A623" stroke-width="3"/>
+<circle cx="795.0" cy="412.5" r="16.5" fill="#0D1B4B" stroke="#F5A623" stroke-width="3"/>
+<circle cx="1170.0" cy="420.0" r="16.5" fill="#0D1B4B" stroke="#F5A623" stroke-width="3"/>
+<circle cx="1005.0" cy="487.5" r="16.5" fill="#0D1B4B" stroke="#F5A623" stroke-width="3"/>
+<circle cx="930.0" cy="150.0" r="16.5" fill="#0D1B4B" stroke="#F5A623" stroke-width="3"/>
+<circle cx="1230.0" cy="322.5" r="16.5" fill="#0D1B4B" stroke="#F5A623" stroke-width="3"/>
+<text x="80" y="170" font-size="28" font-weight="600" font-style="italic" fill="#F5A623">Open source. MIT. No dependencies.</text>
+<text x="80" y="290" font-size="104" font-weight="700" fill="#ffffff">agency-os</text>
+<text x="80" y="360" font-size="42" font-weight="600" fill="#ffffff">Run your agency on</text>
+<text x="80" y="415" font-size="42" font-weight="600" fill="#F5A623">Claude Code and Obsidian.</text>
+<text x="80" y="480" font-size="26" fill="#c9d1ee">A shared vault every session reads and writes.</text>
+<rect x="80" y="520" width="170" height="5" rx="2.5" fill="#F5A623"/>
+<text x="80" y="574" font-size="24" font-weight="600" fill="#ffffff">github.com/growthofinfluence/agency-os</text>
+</svg>
