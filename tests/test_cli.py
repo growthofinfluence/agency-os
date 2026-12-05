@@ -1,7 +1,6 @@
 import os
 import unittest
 
-from agency_os import __version__
 
 from helpers import TEMPLATE, TempDir, run_cli
 

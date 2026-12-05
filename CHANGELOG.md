@@ -6,6 +6,24 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- README landing page: one sentence answer at the top, 60 second quick start, before and after table, FAQ,
+  Troubleshooting and a "Growth Of Influence open source family" section.
+- Self-contained SVG banner and flow diagram in `docs/assets/` (system font stack, navy and gold), and a
+  1280 by 640 `docs/assets/social-preview.png`.
+- `docs/README.md` (docs index) and `docs/REPO-METADATA.md` (recommended description, homepage, topics).
+- `ruff` configuration in `pyproject.toml` and a `ruff` CI job (installed in CI only).
+- Python 3.13 in the CI test matrix, a CODEOWNERS file and a ruff checkbox in the pull request template.
+- Unit tests for the configuration loader (`config.py`) and the terminal helpers (`term.py`).
+
+### Changed
+
+- CONTRIBUTING lists the ruff step and the Python 3.13 CI entry.
+- Removed one unused import in `tests/test_cli.py`.
+- README: the command table now lists every flag the CLI accepts (`init --vault-dir --force`, `lint --quiet --ignore`, `index --stdout`, `loops --today --format`, `spinout --deny --denylist --depth --force`).
+- Documentation: American English throughout, test counts updated, stray spaces before commas and colons removed, one misspelling fixed.
+
 ## [0.2.0] - 2026-11-30
 
 ### Added
@@ -39,7 +57,7 @@ First public release.
   - `index` generates a deterministic All Notes Index, with `--check` for CI;
   - `stats` reports size, link density, orphan rate, hub coverage and activity;
   - `loops` lists open and overdue loops;
-  - `spinout` builds a standalone sanitised client vault and fails on any leak;
+  - `spinout` builds a standalone sanitized client vault and fails on any leak;
   - `session-log`, `checkpoint` and `context` back the Claude Code hooks.
 - Claude Code plugin: SessionStart briefing, Stop session log, PreCompact checkpoint, and the
   `capture`, `open-loops` and `vault-health` skills, and a plugin icon. The repository is also a

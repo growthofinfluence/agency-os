@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="430" viewBox="0 0 1100 430" role="img" aria-label="agency-os flow: SessionStart briefing, work and capture, vault, lint and index, Stop session log, git sync to teammates">
+<title>agency-os flow: SessionStart briefing, work and capture, vault, lint and index, Stop session log, git sync to teammates</title>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0D1B4B"/><stop offset="1" stop-color="#14286b"/></linearGradient>
+<radialGradient id="glow" cx="0.85" cy="0.1" r="0.7"><stop offset="0" stop-color="#F5A623" stop-opacity="0.14"/><stop offset="1" stop-color="#F5A623" stop-opacity="0"/></radialGradient>
+<marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#F5A623"/></marker></defs>
+<style>text{font-family:Quicksand, 'Avenir Next', 'Segoe UI', system-ui, -apple-system, Helvetica, Arial, sans-serif}</style>
+<rect width="1100" height="430" rx="24" fill="url(#bg)"/>
+<rect width="1100" height="430" rx="24" fill="url(#glow)"/>
+<text x="48" y="58" font-size="26" font-weight="700" fill="#ffffff">How agency-os works</text>
+<text x="48" y="84" font-size="15" fill="#c9d1ee">Three hooks and one vault. Every hook exits 0, so a failure never stops a session.</text>
+<rect x="48" y="130" width="200" height="90" rx="14" fill="#0D1B4B" stroke="#F5A623" stroke-width="2.5"/>
+<text x="148.0" y="171.0" font-size="19" font-weight="700" fill="#ffffff" text-anchor="middle">SessionStart</text>
+<text x="148.0" y="197.0" font-size="14" fill="#c9d1ee" text-anchor="middle">briefing from the vault</text>
+<rect x="300" y="130" width="200" height="90" rx="14" fill="#0D1B4B" stroke="#F5A623" stroke-width="2.5"/>
+<text x="400.0" y="171.0" font-size="19" font-weight="700" fill="#ffffff" text-anchor="middle">Work</text>
+<text x="400.0" y="197.0" font-size="14" fill="#c9d1ee" text-anchor="middle">CLAUDE.md, guide, notes</text>
+<rect x="552" y="130" width="200" height="90" rx="14" fill="#0D1B4B" stroke="#F5A623" stroke-width="2.5"/>
+<text x="652.0" y="171.0" font-size="19" font-weight="700" fill="#ffffff" text-anchor="middle">Capture</text>
+<text x="652.0" y="197.0" font-size="14" fill="#c9d1ee" text-anchor="middle">/agency-os:capture</text>
+<rect x="804" y="130" width="248" height="90" rx="14" fill="#0D1B4B" stroke="#F5A623" stroke-width="2.5"/>
+<text x="928.0" y="171.0" font-size="19" font-weight="700" fill="#ffffff" text-anchor="middle">Stop</text>
+<text x="928.0" y="197.0" font-size="14" fill="#c9d1ee" text-anchor="middle">redacted session log</text>
+<path d="M248 175 L298 175" stroke="#F5A623" stroke-width="3" fill="none" marker-end="url(#ah)"/>
+<path d="M500 175 L550 175" stroke="#F5A623" stroke-width="3" fill="none" marker-end="url(#ah)"/>
+<path d="M752 175 L802 175" stroke="#F5A623" stroke-width="3" fill="none" marker-end="url(#ah)"/>
+<rect x="300" y="300" width="452" height="100" rx="14" fill="#F5A623" stroke="#F5A623" stroke-width="2.5"/>
+<text x="526.0" y="346.0" font-size="19" font-weight="700" fill="#0D1B4B" text-anchor="middle">Vault</text>
+<text x="526.0" y="372.0" font-size="14" fill="#0D1B4B" text-anchor="middle">Markdown notes in git, 4 hubs, MOCs, open loops</text>
+<path d="M400 220 L400 298" stroke="#F5A623" stroke-width="3" fill="none" marker-end="url(#ah)"/>
+<path d="M652 220 L652 298" stroke="#F5A623" stroke-width="3" fill="none" marker-end="url(#ah)"/>
+<path d="M928 220 L760 330" stroke="#F5A623" stroke-width="3" fill="none" marker-end="url(#ah)"/>
+<path d="M300 350 L150 225" stroke="#F5A623" stroke-width="3" fill="none" stroke-dasharray="6 6" marker-end="url(#ah)"/>
+<rect x="804" y="300" width="248" height="90" rx="14" fill="#0D1B4B" stroke="#F5A623" stroke-width="2.5"/>
+<text x="928.0" y="341.0" font-size="19" font-weight="700" fill="#ffffff" text-anchor="middle">vault-sync</text>
+<text x="928.0" y="367.0" font-size="14" fill="#c9d1ee" text-anchor="middle">commit, pull, push, teammates</text>
+<path d="M752 350 L802 350" stroke="#F5A623" stroke-width="3" fill="none" marker-end="url(#ah)"/>
+<text x="48" y="330" font-size="14" fill="#c9d1ee">The vault feeds the next</text>
+<text x="48" y="350" font-size="14" fill="#c9d1ee">session briefing.</text>
+</svg>
