@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="400" viewBox="0 0 1280 400" role="img" aria-label="agency-os: a shared vault that every Claude Code session reads and writes">
+<title>agency-os: a shared vault that every Claude Code session reads and writes</title>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0D1B4B"/><stop offset="1" stop-color="#14286b"/></linearGradient>
+<radialGradient id="glow" cx="0.85" cy="0.1" r="0.7"><stop offset="0" stop-color="#F5A623" stop-opacity="0.14"/><stop offset="1" stop-color="#F5A623" stop-opacity="0"/></radialGradient>
+</defs>
+<style>text{font-family:Quicksand, 'Avenir Next', 'Segoe UI', system-ui, -apple-system, Helvetica, Arial, sans-serif}</style>
+<rect width="1280" height="400" rx="24" fill="url(#bg)"/>
+<rect width="1280" height="400" rx="24" fill="url(#glow)"/>
+<line x1="1030.0" y1="200.0" x2="903.5" y2="131.0" stroke="#F5A623" stroke-opacity="0.55" stroke-width="2"/>
+<line x1="1030.0" y1="200.0" x2="1139.25" y2="113.75" stroke="#F5A623" stroke-opacity="0.55" stroke-width="2"/>
+<line x1="1030.0" y1="200.0" x2="880.5" y2="263.25" stroke="#F5A623" stroke-opacity="0.55" stroke-width="2"/>
+<line x1="1030.0" y1="200.0" x2="1168.0" y2="269.0" stroke="#F5A623" stroke-opacity="0.55" stroke-width="2"/>
+<line x1="1030.0" y1="200.0" x2="1041.5" y2="320.75" stroke="#F5A623" stroke-opacity="0.55" stroke-width="2"/>
+<line x1="903.5" y1="131.0" x2="984.0" y2="62.0" stroke="#F5A623" stroke-opacity="0.55" stroke-width="2"/>
+<line x1="1139.25" y1="113.75" x2="1214.0" y2="194.25" stroke="#F5A623" stroke-opacity="0.55" stroke-width="2"/>
+<line x1="1168.0" y1="269.0" x2="1214.0" y2="194.25" stroke="#F5A623" stroke-opacity="0.55" stroke-width="2"/>
+<line x1="880.5" y1="263.25" x2="1041.5" y2="320.75" stroke="#F5A623" stroke-opacity="0.55" stroke-width="2"/>
+<line x1="903.5" y1="131.0" x2="880.5" y2="263.25" stroke="#F5A623" stroke-opacity="0.55" stroke-width="2"/>
+<circle cx="1030.0" cy="200.0" r="25.299999999999997" fill="#F5A623" stroke="#F5A623" stroke-width="3"/>
+<circle cx="903.5" cy="131.0" r="12.649999999999999" fill="#0D1B4B" stroke="#F5A623" stroke-width="3"/>
+<circle cx="1139.25" cy="113.75" r="12.649999999999999" fill="#0D1B4B" stroke="#F5A623" stroke-width="3"/>
+<circle cx="880.5" cy="263.25" r="12.649999999999999" fill="#0D1B4B" stroke="#F5A623" stroke-width="3"/>
+<circle cx="1168.0" cy="269.0" r="12.649999999999999" fill="#0D1B4B" stroke="#F5A623" stroke-width="3"/>
+<circle cx="1041.5" cy="320.75" r="12.649999999999999" fill="#0D1B4B" stroke="#F5A623" stroke-width="3"/>
+<circle cx="984.0" cy="62.0" r="12.649999999999999" fill="#0D1B4B" stroke="#F5A623" stroke-width="3"/>
+<circle cx="1214.0" cy="194.25" r="12.649999999999999" fill="#0D1B4B" stroke="#F5A623" stroke-width="3"/>
+<text x="72" y="120" font-size="22" font-weight="600" font-style="italic" fill="#F5A623">Claude Code plus Obsidian.</text>
+<text x="72" y="196" font-size="68" font-weight="700" fill="#ffffff">agency-os</text>
+<text x="72" y="250" font-size="30" font-weight="500" fill="#ffffff">Run your agency on a shared brain.</text>
+<text x="72" y="300" font-size="20" fill="#c9d1ee">One vault. Every session reads it first and writes back as it goes.</text>
+<rect x="72" y="326" width="150" height="4" rx="2" fill="#F5A623"/>
+<text x="72" y="368" font-size="16" font-weight="600" fill="#F5A623" letter-spacing="2">GROWTH OF INFLUENCE  |  OPEN SOURCE  |  MIT</text>
+</svg>

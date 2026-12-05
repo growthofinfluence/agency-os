@@ -35,7 +35,7 @@ writes the same hooks into `.claude/settings.json`, and the CLI works on its own
 ### Do I need Obsidian?
 
 The vault is plain Markdown with `[[wikilinks]]`, so everything works without it: Claude Code
-reads and wirtes the files, lint and the index run anywhere. Obsidian is how people browse it:
+reads and writes the files, lint and the index run anywhere. Obsidian is how people browse it:
 the graph, backlinks, the Home dashboard, templates.
 
 ### Will the hooks slow my sessions down?
