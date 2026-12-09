@@ -20,7 +20,7 @@ How the studio runs: the team, the decisions we have made and why, internal syst
 
 - [[Vault Guide for Claude Code Sessions]]: read first, every session.
 - [[SOP, Capturing Knowledge From a Session]]: what a session writes back, and where.
-- [[SOP, Spinning Out a Client Vault]]: handing a client their own sanitised vault.
+- [[SOP, Spinning Out a Client Vault]]: handing a client their own sanitized vault.
 - [[Knowledge Base MOC]] and [[Meetings MOC]].
 
 ## Internal systems

@@ -9,7 +9,7 @@ description = "Run your agency on Claude Code and Obsidian: a shared vault every
 readme = "README.md"
 requires-python = ">=3.9"
 license = { text = "MIT" }
-authors = [{ name = "Chris Fountoulis", email = "chris@growthofinfluence.com" }]
+authors = [{ name = "Chris Fountoulis" }]
 keywords = ["claude-code", "obsidian", "agency", "knowledge-base", "second-brain", "claude-code-plugin"]
 classifiers = [
   "Development Status :: 4 - Beta",
@@ -63,3 +63,13 @@ version = { attr = "agency_os.__version__" }
 "share/agency-os/template-vault/07 - Templates" = ["template-vault/07 - Templates/Client.md", "template-vault/07 - Templates/Decision Record.md", "template-vault/07 - Templates/Meeting.md", "template-vault/07 - Templates/Open Loop.md", "template-vault/07 - Templates/Project.md", "template-vault/07 - Templates/SOP.md", "template-vault/07 - Templates/Session Log.md"]
 "share/agency-os/template-vault/08 - Sessions" = ["template-vault/08 - Sessions/2026-10-27 Sessions, jonas.md", "template-vault/08 - Sessions/2026-10-28 Sessions, sam.md"]
 "share/agency-os/template-vault/99 - Archive" = ["template-vault/99 - Archive/Rate Card 2025.md"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py39"
+extend-exclude = ["tests/fixtures", "template-vault"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "B"]
+# Long lines, short names like `l` and positional re.split flags are deliberate here.
+ignore = ["E501", "E731", "E401", "E741", "B034", "B904"]

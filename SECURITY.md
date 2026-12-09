@@ -5,7 +5,7 @@ into prompts. A bug that lets a secret reach disk, git or a client spinout is a 
 
 ## Reporting a vulnerability
 
-Email **chris@growthofinfluence.com** with:
+Use the **Report a vulnerability** button on the repository's Security tab (GitHub private vulnerability reporting) and include:
 
 - what you found and how to reproduce it (a minimal vault or transcript is ideal; please use made
   up data, never a real credential),

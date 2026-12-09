@@ -2,7 +2,7 @@
 
 # Contributing
 
-Thanks for helping. agency-os is small on purpose: a standard library CLI , a Claude Code plugin
+Thanks for helping. agency-os is small on purpose: a standard library CLI, a Claude Code plugin
 and a template vault. Changes that keep it that way are the easiest to merge.
 
 ## Setup
@@ -19,7 +19,7 @@ To try the plugin from your checkout: `claude --plugin-dir /path/to/agency-os`.
 ## Before you open a pull request
 
 > [!IMPORTANT]
-> CI runs the test suite on Python 3.9 and 3.12 on Linux and on macOS, plus a job that installs
+> CI runs the test suite on Python 3.9, 3.12 and 3.13 on Linux and on macOS, plus a ruff job and a job that installs
 > the package and lints the template vault from it. Run the commands below before you push.
 
 - `python3 -m unittest discover -s tests` passes on Python 3.9.
@@ -28,6 +28,8 @@ To try the plugin from your checkout: `claude --plugin-dir /path/to/agency-os`.
   `python3 scripts/agency-os index template-vault` and commit the result.
 - Files added to `template-vault/` or `templates/` are listed under
   `[tool.setuptools.data-files]` in `pyproject.toml` (a test fails until they are).
+- `ruff check .` is clean (`pip install ruff`; config in `pyproject.toml`). Ruff is a development tool
+  only, never a runtime dependency.
 - No runtime dependencies. The hooks run on every turn of every session on every teammate's
   machine; nothing to install is a feature.
 - No em or en dashes in any file. A test enforces it.
@@ -47,7 +49,7 @@ Why the existing checks exist and how they are tested is in
 ## Changing the template vault
 
 The template vault is documentation as much as data: it is the example every new team copies.
-Keep the fictional agency consistent (Northwind Studio, its three clients , five people), tag
+Keep the fictional agency consistent (Northwind Studio, its three clients, five people), tag
 example content with `example` so `init --no-examples` can remove it, and make sure
 `init --no-examples` still produces a lint-clean vault (a test checks).
 

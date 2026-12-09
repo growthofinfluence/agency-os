@@ -1,4 +1,4 @@
-"""``agency-os spinout``: one client's notes as a standalone, sanitised vault.
+"""``agency-os spinout``: one client's notes as a standalone, sanitized vault.
 
 Selection
   1. The client note, plus any notes in a folder named after the client

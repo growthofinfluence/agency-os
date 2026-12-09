@@ -3,7 +3,6 @@
   "description": "Agency OS: a shared Obsidian vault that every Claude Code session reads at start and writes to as it works.",
   "owner": {
     "name": "Chris Fountoulis",
-    "email": "chris@growthofinfluence.com",
     "url": "https://github.com/chris-fountoulis"
   },
   "plugins": [

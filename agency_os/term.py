@@ -1,4 +1,4 @@
-"""Tiny terminal helpers: colour only on a TTY, and only when NO_COLOR is unset."""
+"""Tiny terminal helpers: color only on a TTY, and only when NO_COLOR is unset."""
 
 import os
 import sys
