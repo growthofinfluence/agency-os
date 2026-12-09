@@ -9,7 +9,7 @@ description = "Run your agency on Claude Code and Obsidian: a shared vault every
 readme = "README.md"
 requires-python = ">=3.9"
 license = { text = "MIT" }
-authors = [{ name = "Chris Fountoulis", email = "chris@growthofinfluence.com" }]
+authors = [{ name = "Chris Fountoulis" }]
 keywords = ["claude-code", "obsidian", "agency", "knowledge-base", "second-brain", "claude-code-plugin"]
 classifiers = [
   "Development Status :: 4 - Beta",
